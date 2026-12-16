@@ -21,5 +21,5 @@
 
 ## Reproducibility
 - Frozen v8b body, ~990g model, mass checked before every gate
-- Every keeper: ONNX + sha256 manifest + gate JSON
-- Qwen/vLLM off during training, one GPU job at a time
+- Every keeper: ONNX + sha256 manifest + gate JSON (kept in private working repo)
+- Training jobs run sequentially on one GPU
